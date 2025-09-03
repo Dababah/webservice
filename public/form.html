@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Form Input</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Input Data</h1>
+    <form id="dataForm" enctype="multipart/form-data">
+      <input type="text" name="nama" placeholder="Nama" required>
+      <input type="number" name="tinggi" placeholder="Tinggi Badan" required>
+      <input type="date" name="tanggal" required>
+      <input type="file" name="gambar" accept="image/*" required>
+      <button type="submit">Simpan</button>
+    </form>
+    <div style="margin-bottom: 15px;">
+      <a href="home.html">
+        <button type="button">Kembali ke Home</button>
+      </a>
+    </div>
+  </div>
+  
+  <script src="script.js"></script>
+</body>
+</html>
